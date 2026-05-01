@@ -1,11 +1,3 @@
-"""
-Inference script for Mouse Behavior Classifier.
-
-Usage:
-    python predict.py --file data/X.npy
-    python predict.py --sample 0
-"""
-
 import argparse
 import numpy as np
 import pandas as pd
