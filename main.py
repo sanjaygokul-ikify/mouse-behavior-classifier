@@ -1,14 +1,3 @@
-"""
-Mouse Behavior Classifier
---------------------------
-CNN-LSTM model classifying 30+ social mouse behaviours from pose estimation keypoints.
-Accuracy: ~90%
-
-Usage:
-    python data/generate_sample_data.py   # first time only
-    python main.py
-"""
-
 import numpy as np
 import pandas as pd
 from sklearn.model_selection import train_test_split
